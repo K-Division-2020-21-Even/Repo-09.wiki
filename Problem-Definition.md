@@ -2,7 +2,7 @@
 
 2.**Designers**: Pavan,Harsha,Anand,Vaishnavi and Aizaz
 
-3.**Client ** : Jyoti Mam
+3.**Client**: Jyoti Mam
 
 4.**Users ** : Teachers
 
