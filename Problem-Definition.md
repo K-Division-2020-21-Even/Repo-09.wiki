@@ -1,10 +1,10 @@
 1.**Need Statement** :Bio Mimic Bot
 
-2.**Designers **: Pavan,Harsha,Anand,Vaishnavi and Aizaz
+2.**Designers ** : Pavan,Harsha,Anand,Vaishnavi and Aizaz
 
-3.**Client **: Jyoti Mam
+3.**Client ** : Jyoti Mam
 
-4.**Users **: Teachers
+4.**Users ** : Teachers
 
 
 ## Questions and Answers
