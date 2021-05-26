@@ -1,6 +1,9 @@
 1.Need Statement :Bio Mimic Bot
+
 2.Designers:Pavan,Harsha,Anand,Vaishnavi and Aizaz
+
 3.Client:Jyoti Mam
+
 4.Uers:Teachers
 
 
@@ -15,7 +18,7 @@
 |6|What should be the battery back up?| atleast 3 hrs|constraint|
 |7|How many actions do you want the Bot to mimic at once|1|constraint|
 |8|What is the duration to build the project?| 2 months|constraint|
-|9|Is there any age restriction for the use of the bot?| yes,adults with age more than 18|constrain|
+|9|Is there any age restriction for the use of the bot?| yes,adults with age more than 18|constraint|
 |10|On what type of surfaces should the bot be used?| vigorous ground as well as smooth surfaces|objective|
 |11|Do you want the bot to be portable and light weight?| yes, as light as possible|objective|
 |12|Do you want the bot have any display functions?| yes,if possible| objective and function|
