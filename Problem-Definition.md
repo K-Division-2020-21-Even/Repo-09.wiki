@@ -30,7 +30,7 @@
 * Would you u like interact with bot?
 * On what type of surfaces should the bot be used?
 
-# Constiants
+### Constraints
 
 * Do you want the bot to make any sound while working?
 * Do you want the machine to identify obstacles?
