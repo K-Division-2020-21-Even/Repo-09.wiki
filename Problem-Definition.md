@@ -16,3 +16,9 @@
 |13|Do you want the battery to be rechargeable?| yes|....|
 |14|Do you want the Bot to make any sound while working?| yes,buzzer sound|...|
 |15|Do you want the bot to be attractive ?| yes|...|
+
+
+
+## Problem statement
+
+### Design a Bot that immitates the action of cat. The dimensions of the bot should be approximately 1.5ft* 1.5ft *1.5 ft weighing as light as possible. The bot 
