@@ -12,8 +12,8 @@
 |9|Is there any age restriction for the use of the bot?| yes,should be used only by adults|constrain|
 |10|On what type of surfaces should the bot be used?| vigorous ground as well as smooth surfaces|objective|
 |11|Do you want the bot to be portable and light weight?| yes, as light as possible|objective|
-|12|Do you want the bot have any display functions?| yes,if possible| objective|
-|13|Do you want the battery to be rechargeable?| yes| constrain|
+|12|Do you want the bot have any display functions?| yes,if possible| objective and function|
+|13|Do you want the battery to be rechargeable?| yes| object|
 |14|Do you want the Bot to make any sound while working?| yes,buzzer sound|function|
 |15|Do you want the bot to be attractive ?| yes|objective|
 
