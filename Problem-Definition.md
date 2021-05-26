@@ -30,6 +30,11 @@ Which action do you want to mimic  humans / animals?
 Would you u like interact with bot?
 On what type of surfaces should the bot be used?
 
+* Do you want the bot to make any sound while working?
+* Do you want the machine to identify obstacles?
+* Which action do you want the bot to mimic  humans / animals?
+* Do you want the bot to have any display functions?
+
 
 ## Problem definition:
 
