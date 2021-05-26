@@ -3,11 +3,7 @@
 3.Client:Jyoti Mam
 4.Uers:Teachers
 
-# Objectives
-1. Do you want the machine to identify obstacles?
-Which action do you want to mimic  humans / animals?
-Would you u like interact with bot?
-On what type of surfaces should the bot be used?
+
 ## Questions and Answers
 |Sl.No|Questions|Answers|Objective/Constrains/Function|
 |-----|---------|-------|-----------------------------|
@@ -28,7 +24,13 @@ On what type of surfaces should the bot be used?
 |15|Do you want the bot to be attractive ?| yes|objective|
 
 
+### Objectives
+1. Do you want the machine to identify obstacles?
+Which action do you want to mimic  humans / animals?
+Would you u like interact with bot?
+On what type of surfaces should the bot be used?
 
-## Problem statement:
+
+## Problem definition:
 
 Design a Bot that immitates the action of cat. The dimensions of the bot should be approximately 1.5ft* 1.5ft *1.5 ft weighing as light as possible. The bot should be able to work for 3 hours and should be rechargeable. It should be able to work on ground as well as smooth surface, identify obstacles and move aside.  
