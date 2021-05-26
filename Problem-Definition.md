@@ -4,7 +4,7 @@
 |1|What is the size of the Bot?|1.5 ft*1.5ft *1.5ft|constrain|
 |2|What is the budget of the project?| 3500rs|constrain|
 |3|Do you want the machine to identify obstacles?| yes|objective and function|
-|4|Which action do you want the Bot to mimic humans/animals? If animal specify| Animal-cat|objective|
+|4|Which action do you want the Bot to mimic humans/animals? If animal specify| Animal-cat|objective and function|
 |5|Would you like to interact with the bot?| yes|objective|
 |6|What should be the battery back up?| atleast 3 hrs|constrain|
 |7|How many actions do you want the Bot to mimic at once| 2 is enough|constrain|
