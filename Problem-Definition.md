@@ -22,7 +22,7 @@
 |10|On what type of surfaces should the bot be used?| vigorous ground as well as smooth surfaces|objective|
 |11|Do you want the bot to be portable and light weight?| yes, as light as possible|objective|
 |12|Do you want the bot have any display functions?| yes,if possible| objective and function|
-|13|Do you want the battery to be rechargeable?| yes| object|
+|13|Do you want the battery to be rechargeable?| yes| objective|
 |14|Do you want the bot to make any sound while working?| yes|function|
 |15|Do you want the bot to be attractive ?| yes|objective|
 
