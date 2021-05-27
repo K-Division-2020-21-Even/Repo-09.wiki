@@ -1,6 +1,6 @@
 # BIOMIMIC BOTS
 ## What are bio mimic bots?
-Designers are creating robots that mimic animals found in nature to create lifelike robotic counterparts.
+Designers are creating robots that mimic actions of animals found in nature to create life like robotic counterparts.
 ## Team members
 
 |Sl.No|Student Name|USN|Roll.No|
