@@ -23,7 +23,7 @@
 |11|Do you want the bot to be portable and light weight?| yes, as light as possible|objective|
 |12|Do you want the bot have any display functions?| yes,if possible| objective and function|
 |13|Do you want the battery to be rechargeable?| yes| object|
-|14|Do you want the bot have any display functions?| yes,buzzer sound|function|
+|14|Do you want the bot to make any sound while working?| yes|function|
 |15|Do you want the bot to be attractive ?| yes|objective|
 
 
