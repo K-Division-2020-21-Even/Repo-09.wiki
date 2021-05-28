@@ -48,4 +48,4 @@
 
 ## Problem definition:
 
-Design a portable Bot that imitates the action of cat. The dimensions of the bot should be approximately 1.5ft* 1.5ft *1.5 ft weighing as light as possible. The bot should be able to work for 3 hours and should be rechargeable. It should be able to work on ground as well as smooth surface, identify obstacles and move aside. The bot should operable only by adults. It should be able to make sound when working , display actions and interact with the user.
+Design a portable and attractive bot that imitates the action of cat. The  bot should be approximately 1.5ft* 1.5ft *1.5 ft weighing as light as possible. The bot should be able to work continuously  3 hours. It should be able to work on ground as well as smooth surface, identify obstacles and take action accordingly. The bot is used by adults. It should be able to make sound when walking. It should be able to display the status of actions and able interact with the user.
