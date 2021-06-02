@@ -41,7 +41,8 @@ _Design a portable, attractive Bot that imitates the walking action of the cat. 
 * Do you want the bot to make any sound while working?
 * Which action do you want the bot to mimic  humans / animals?
 * Do you want the bot to have any display functions?
-## Problem definition 1.2: _Design a portable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly , make sound while walking. work on ground as well as rough surfaces. The bot should be interactive._
+## Problem definition 1.2: 
+_Design a portable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly , make sound while walking. work on ground as well as rough surfaces. The bot should be interactive._
 
 ### Functions
 * Do you want the machine to identify obstacles?
