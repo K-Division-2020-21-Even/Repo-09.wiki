@@ -30,3 +30,4 @@ We’ve seen lots of robotic pets, and for some reason there have been far more 
 
 ## References
 1. https://hackaday.com/2018/03/06/the-sensor-array-that-grew-into-a-robot-cat/
+2. https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F478366791667041703%2F&psig=AOvVaw0ejP_KCr21MWnn8VG81Bvu&ust=1622711467806000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMiqmMfN-PACFQAAAAAdAAAAABAD
