@@ -27,13 +27,13 @@
 |15|Do you want the bot to be attractive ?| yes| objective|
 
 
-###Objectives
+### Objectives
 * Do you want the machine to identify obstacles?
 * Which action do you want to mimic  humans / animals?
 * Would you u like interact with bot?
 * On what type of surfaces should the bot be used?
 
-##Problem definition 1.1:
+## Problem definition 1.1:
 _Design a portable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly ,work on ground as well as rough surfaces. The bot should be interactive._
 
 ### Constraints
