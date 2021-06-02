@@ -19,7 +19,7 @@ Human brains evolved to pay extra attention to anything that resembles a face. (
 
 While the name of the project signals [Rhongzhong]’s eventual intention, he has yet to release project details to the open-source community. But by reading his project page and scrutinizing his YouTube videos (a recent one is embedded below) we can decipher some details. Motion comes via hobby remote-control servos orchestrated by an Arduino. Higher-level functions such as awareness of environment and Alexa integration are handled by a Raspberry Pi 3.
 
-https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.pinimg.com%2F564x%2Fbf%2F30%2Faf%2Fbf30affa2e60d53a5d164009c2200172.jpg&imgrefurl=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F478366791667041703%2F&tbnid=G4B-QKEEvNp5HM&vet=12ahUKEwj03JS2zfjwAhVSSHwKHW37BGoQMyggegUIARCcAg..i&docid=hsmt59oqpAFUBM&w=480&h=360&q=robo%20cat&ved=2ahUKEwj03JS2zfjwAhVSSHwKHW37BGoQMyggegUIARCcAg
+![image 1](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.pinimg.com%2F564x%2Fbf%2F30%2Faf%2Fbf30affa2e60d53a5d164009c2200172.jpg&imgrefurl=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F478366791667041703%2F&tbnid=G4B-QKEEvNp5HM&vet=12ahUKEwj03JS2zfjwAhVSSHwKHW37BGoQMyggegUIARCcAg..i&docid=hsmt59oqpAFUBM&w=480&h=360&q=robo%20cat&ved=2ahUKEwj03JS2zfjwAhVSSHwKHW37BGoQMyggegUIARCcAg)
 
 The secret (for now) sauce are the mechanical parts that tie them all together. From impact-absorption spring integrated into the upper leg to how its wrists/ankles articulate. [Rongzhong] believes the current iteration is far too difficult to build and he wants to simplify construction before release. And while we don’t have much information on the software, the sensor array that started it all implies some level of sensor fusion capabilities.
 
