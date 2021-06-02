@@ -27,18 +27,21 @@
 |15|Do you want the bot to be attractive ?| yes| objective|
 
 
-### Objectives
+###Objectives
 * Do you want the machine to identify obstacles?
 * Which action do you want to mimic  humans / animals?
 * Would you u like interact with bot?
 * On what type of surfaces should the bot be used?
 
+##Problem definition 1.1:
+_Design a portable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly ,work on ground as well as rough surfaces. The bot should be interactive._
+
 ### Constraints
 
 * Do you want the bot to make any sound while working?
-* Do you want the machine to identify obstacles?
 * Which action do you want the bot to mimic  humans / animals?
 * Do you want the bot to have any display functions?
+## Problem definition 1.2: _Design a portable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly , make sound while walking. work on ground as well as rough surfaces. The bot should be interactive._
 
 ### Functions
 * Do you want the machine to identify obstacles?
@@ -46,6 +49,6 @@
 * Do you want the bot have any display functions?
 * Do you want the bot have any display functions?
 
-## Problem definition:
+## Problem definition 1.3:
 
-Design a portable and attractive bot that imitates the action of cat. The  bot should be approximately 1.5ft* 1.5ft *1.5 ft weighing as light as possible. The bot should be able to work continuously  3 hours. It should be able to work on ground as well as smooth surface, identify obstacles and take action accordingly. The bot is used by adults. It should be able to make sound when walking. It should be able to display the status of actions and able interact with the user.
+_Design a portable and attractive bot that imitates the action of cat. The  bot should be approximately 1.5 cubic ft in dimension. The bot should be able to work continuously  3 hours. It should be able to work on ground as well as smooth surface, identify obstacles and take action accordingly. The bot is used by adults. It should be able to make sound when walking. It should be able to display the status of actions and able interact with the user._
