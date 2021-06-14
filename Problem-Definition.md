@@ -28,10 +28,10 @@
 
 
 ## Objectives
-* Do you want the machine to identify obstacles?
-* Which action do you want to mimic  humans / animals?
-* Would you u like interact with bot?
-* On what type of surfaces should the bot be used?
+* Machine should identify the obstacles.
+* The bot imitates the walking action of the cat.
+* The bot should be interact with user.
+* The bot should work on ground as well as rough surface.
 * Do you want the bot to be portable and light weight?
 * Do you want the bot have any display functions?
 * Do you want the battery to be rechargeable?
