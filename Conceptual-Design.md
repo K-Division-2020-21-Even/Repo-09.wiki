@@ -4,5 +4,5 @@
 
 # Morphological chart
 
-![image 2](https://github.com/K-Division-2020-21-Even/Repo-09/commit/83c09888cbae034bf4eaf9b3611e80440152d687)
+![](https://user-images.githubusercontent.com/84034700/121875304-eb4b5980-cd25-11eb-80bf-811f74eea597.png)
 
