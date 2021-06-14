@@ -32,13 +32,13 @@
 * The bot imitates the walking action of the cat.
 * The bot should be interact with user.
 * The bot should work on ground as well as rough surface.
-* Do you want the bot to be portable and light weight?
-* Do you want the bot have any display functions?
-* Do you want the battery to be rechargeable?
-* Do you want the bot to be attractive ?
+* The bot should be portable and light weight.
+* The bot should have display function.
+* The battery should be rechargable.
+* The bot should be attractive.
 
 ### Problem definition 1.1:
- _Design a portable, rechargable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly ,work on ground as well as rough surfaces. The bot should be interactive._
+ _Design a portable, rechargable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly ,work on ground as well as rough surfaces. The bot should be interactive. The bot should have display function.
 
 ## Constraints
 
