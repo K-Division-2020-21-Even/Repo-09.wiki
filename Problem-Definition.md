@@ -53,11 +53,11 @@
  _Design a Bot of approximate size 1.5 cubic feet which imitate at least one action at once particular time ,it should work at least 3 hours for single charge. The bot to be ready within 2 months under 3500 INR._
 
 ## Functions
-* Do you want the machine to identify obstacles?
-* Which action do you want the Bot to mimic humans/animals? If yes ,specify the animal.
-* On what type of surfaces should the bot be used?
-* Do you want the bot have any display functions?
-* Do you want the bot to make any audio while working?
+* The machine should identify obstacles.
+* The bot should imitates the walking mechanism of animal. Specifically cat.
+* The bot should work on ground as well as rough surface.
+* The bot should have display function.
+* The bot should make audio while working.
 
 ### Problem definition 1.3:
  _Design a bot of which imitates the action of walking of a cat. The bot should be able to detect obstacle and take action accordingly ,it should work on both vigorous and smooth surfaces, it should acknowledge the user using audio and display function._
