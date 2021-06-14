@@ -2,7 +2,7 @@
 
 2.**Designers**: Pavan,Harsha,Anand,Vaishnavi and Aizaz
 
-3.**Client/User**: Miss Jyoti Gadad
+3.**Client/User**: Ms Jyoti Gadad
 
 
 
