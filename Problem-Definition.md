@@ -50,7 +50,7 @@
 * Is there any age restriction for the use of the bot?
 
 ### Problem definition 1.2: 
- _Design a Bot of approximate size 1.5 cubic feet which imitate at least one action at once particular time ,it should work at least 3 hours for single charge. The bot to be ready within 2 months under 3500 INR._
+ _Design a portable, rechargable, attractive Bot that imitates the walking action of the cat. The bot should be able to detect obstacle and take action accordingly ,work on ground as well as rough surfaces. The bot should be interactive. The bot should have display function. Which is approximately 1.5 cubic feet in size which imitate at least one action at once particular time ,it should work at least 3 hours for single charge. The bot to be ready within 2 months under 3500 INR._
 
 ## Functions
 * The machine should identify obstacles.
@@ -59,8 +59,6 @@
 * The bot should have display function.
 * The bot should make audio while working.
 
-### Problem definition 1.3:
- _Design a bot of which imitates the action of walking of a cat. The bot should be able to detect obstacle and take action accordingly ,it should work on both vigorous and smooth surfaces, it should acknowledge the user using audio and display function._
 
 ## Final Problem definition:
 
