@@ -14,11 +14,11 @@
 |------------------|---------|----------|----------|----------|----------|----------|
 |(name of design holder) -->||Pavan|Anand|Harsha|Aizaz|Vaishnavi|
 |Safety|9||||||
-|Ease of use|||||||
-|portability||||||
-|Use of standard products||||||
-|space consumed||||||
-|cost||||||
+|Ease of use|7||||||
+|portability|5|||||
+|Use of standard products|8|||||
+|space consumed|6|||||
+|cost|5|||||
 |Score(+)||||||
 |Score(-)||||||
 |total||||||
