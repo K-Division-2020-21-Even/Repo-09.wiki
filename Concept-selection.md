@@ -16,9 +16,9 @@
 |Safety|5|||datum|||
 |Ease of use|7|||datum|||
 |portability|5|||datum|||
-|Use of standard products|8|||||
-|space consumed|6|||||
-|cost|5|||||
+|Use of standard products|8|||datum|||
+|space consumed|6|||datum|||
+|cost|5|||datum|||
 |Score(+)||||||
 |Score(-)||||||
 |total||||||
