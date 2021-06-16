@@ -10,5 +10,4 @@
 # Morphological chart
 
 Concept 1
-![](https://user-images.githubusercontent.com/84034700/121875304-eb4b5980-cd25-11eb-80bf-811f74eea597.png)
-
+![pavan](https://github.com/K-Division-2020-21-Even/Repo-09/blob/470c08d291dd06bf4720cda25d06df236071776f/Pavan%5B1%5D.jpg)
