@@ -21,4 +21,4 @@
 ### Concept 4
 
 ![aejaz](https://github.com/K-Division-2020-21-Even/Repo-09/blob/4922a212fa33db901613b9724c512ee13b571425/Aejaz1%5B1%5D.jpg)
-[aejazz](https://github.com/K-Division-2020-21-Even/Repo-09/blob/4922a212fa33db901613b9724c512ee13b571425/Aejaz2%5B1%5D.jpg)
+![aejazz](https://github.com/K-Division-2020-21-Even/Repo-09/blob/4922a212fa33db901613b9724c512ee13b571425/Aejaz2%5B1%5D.jpg)
