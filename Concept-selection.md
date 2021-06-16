@@ -63,7 +63,7 @@
 
 ![final](https://github.com/K-Division-2020-21-Even/Repo-09/blob/8e5e017663351cd3fde3c59c5052da451f83f253/IMG_20210616_143650%5B1%5D.jpg)
 
-##Function clustering
+## Function clustering
 |Walking| Direction| Indication|
 |-------|---------|----------|
 |Receive commands| Sense Obstacles| On/Off|
