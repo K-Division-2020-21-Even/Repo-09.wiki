@@ -2,7 +2,7 @@
 ## Assign weight to the objects
 |Objectives|weights|
 |----------|-------|
-|safety|9|
+|safety|5|
 |Ease of use|7|
 |portability|5|
 |Use of standard products|8|
