@@ -60,4 +60,4 @@
 
 
 ## Selected design drawing
-![final](https://github.com/K-Division-2020-21-Even/Repo-09/blob/0552d9bdadd01c93fd9812180eef6a2fb68d3614/IMG-20210616-WA0018%5B1%5D.jpg)
+
