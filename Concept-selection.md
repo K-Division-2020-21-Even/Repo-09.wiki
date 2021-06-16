@@ -28,7 +28,7 @@
 ## Justification for the scores given
 | Design no. | Objective | Score given | Justification for the score alloted|
 |------------|-----------|-------------|------------------------------------|
-|Design 1 (Pavan)||||
+|Design 1 (Pavan)|Safety|+|because of the rubber material the device is safe |
 |Design 2 (Anand)||||
 |Design 3 (Harsha)||||
 |Design 4 (Aizaz)||||
