@@ -6,6 +6,7 @@
 |Ease of use|7|
 |portability|5|
 |Use of standard products|8|
+|Space consumed|6|
 |cost|5|
 
 ## Pug chart
@@ -16,6 +17,7 @@
 |Ease of use|||||||
 |portability||||||
 |Use of standard products||||||
+|space consumed||||||
 |cost||||||
 |Score(+)||||||
 |Score(-)||||||
