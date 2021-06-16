@@ -29,15 +29,15 @@
 | Design no. | Objective | Score given | Justification for the score alloted|
 |------------|-----------|-------------|------------------------------------|
 |Design 1 (Pavan)|Safety|+|because of the rubber material the device is safe |
-||Ease of use|0|both bots are easy to use as one uses mobile app and other uses remote|
+||Ease of use|0|using mobile app is complicated than remote|
 ||Portability|0|both designs weigh almost equal|
 ||Use of standard products|+|Using of servo motor is more effcient|
 ||Installation|-| Installation is difficult due to use of mobile app|
 ||space consumption|0|both designs consume same space|
 ||cost|-|servo motors are costly|
-|Design 2 (Anand)|Safety|+|because of the rubber material the device is safe |
-||Ease of use|0|both bots are easy to use as one uses mobile app and other uses remote|
-||Portability|0|both designs weigh almost equal|
+|Design 2 (Anand)|Safety|-|This de3sign uses metal|
+||Ease of use|-|using mobile app is complicated than remote|
+||Portability|-|both designs weigh almost equal|
 ||Use of standard products|+|Using of servo motor is more effcient|
 ||Installation|-| Installation is difficult due to use of mobile app|
 ||space consumption|0|both designs consume same space|
