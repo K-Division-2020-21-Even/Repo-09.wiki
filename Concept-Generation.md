@@ -19,4 +19,5 @@
 ![harsha](https://github.com/K-Division-2020-21-Even/Repo-09/blob/470c08d291dd06bf4720cda25d06df236071776f/Harsha%5B1%5D.jpg)
 
 ### Concept 4
-https://github.com/K-Division-2020-21-Even/Repo-09/blob/4922a212fa33db901613b9724c512ee13b571425/Aejaz1%5B1%5D.jpg
+
+![aejaz](https://github.com/K-Division-2020-21-Even/Repo-09/blob/4922a212fa33db901613b9724c512ee13b571425/Aejaz1%5B1%5D.jpg)
