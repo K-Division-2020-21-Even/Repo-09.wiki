@@ -15,15 +15,15 @@
 |------------------|---------|----------|----------|----------|----------|----------|
 |(name of design holder) -->||Pavan|Anand|Harsha|Aizaz|Vaishnavi|
 |Safety|3|+|-|datum|-|0|
-|Ease of use|7|0|-|datum|0|+|
+|Ease of use|7|-|-|datum|0|+|
 |portability|5|0|-|datum|-|0|
 |Installation|6|-|+|datum|0|+|
-|Use of standard products|8|+|+|datum|-|0|
+|Use of standard products|8|+|+|datum|-|-|
 |space consumed|6|0|-|datum|+|-|
 |cost|5|-|-|datum|0|-|
 |Score(+)||13|14|0|6|13|
-|Score(-)||11|21|0|10|11|
-|total||2|-7|0|-4|2|
+|Score(-)||18|21|0|10|19|
+|total||-5|-7|0|-4|-6|
 
 ## Justification for the scores given
 | Design no. | Objective | Score given | Justification for the score alloted|
