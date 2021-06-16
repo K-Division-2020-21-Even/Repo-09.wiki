@@ -11,4 +11,4 @@ Designers are creating robots that mimic actions of animals found in nature to c
 |2|Anand|01fe20bec102|1136|
 |3|Harsha|01fe20bec202|1150|
 |4|Vaishnavi|01fe20bec101|1135|
-|5|Aejaz|01fe20bec202|1155|
+|5|Aizaz|01fe20bec202|1155|
