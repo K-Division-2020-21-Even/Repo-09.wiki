@@ -1,5 +1,7 @@
 # Bio-mimic Bot
 Aim: The aim of the project is to develop a bio-mimic bot which imitates the actions of cat.
+
+
 ![CAT](https://hackster.imgix.net/uploads/attachments/448355/_9qP3F0EmGU.Z?auto=compress%2Cformat&w=900&h=675&fit=min)
 
 
