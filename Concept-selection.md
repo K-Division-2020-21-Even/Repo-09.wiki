@@ -21,9 +21,9 @@
 |Use of standard products|8|+|+|datum|-|-|
 |space consumed|6|0|-|datum|+|-|
 |cost|5|-|-|datum|0|-|
-|Score(+)||13|14|0|6|13|
-|Score(-)||18|21|0|10|19|
-|total||-5|-7|0|-4|-6|
+|Score(+)||11|14|0|6|13|
+|Score(-)||18|26|0|16|19|
+|total||-7|-12|0|-10|-6|
 
 ## Justification for the scores given
 | Design no. | Objective | Score given | Justification for the score alloted|
