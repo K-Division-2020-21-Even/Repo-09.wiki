@@ -50,13 +50,13 @@
 ||Installation|0| installation is complex due to use of potentiometer |
 ||space consumption|+|less compact |
 ||cost|-|more costlier due to servos and many sensors|
-|Design 5 (Vaishnavi)|Safety|-|This de3sign uses metal|
-||Ease of use|-|using mobile app is complicated than remote|
-||Portability|-|both designs weigh almost equal|
-||Use of standard products|+|Using of servo motor is more efficient|
-||Installation|-| Installation is easy due to use of buttons|
-||space consumption|0|requires more space compared to reference design|
-||cost|-|servo motors are costly|
+|Design 5 (Vaishnavi)|Safety|0|This design similar to reference and safe|
+||Ease of use|+|buttons are easy to use|
+||Portability|0|this design weigh same as reference design|
+||Use of standard products|-|Using of dc motor is not accurate and efficient|
+||Installation|+| Installation is easy due to use of buttons|
+||space consumption|-|requires more space compared to reference design|
+||cost|-|dc motor is more expensive compared to stepper|
 
 
 ## Selected design drawing
