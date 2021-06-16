@@ -13,7 +13,7 @@
 |Design objectives | weights | design 1 | design 2 | design 3 | design 4 | design 5 |
 |------------------|---------|----------|----------|----------|----------|----------|
 |(name of design holder) -->||Pavan|Anand|Harsha|Aizaz|Vaishnavi|
-|Safety|9||||||
+|Safety|5||||||
 |Ease of use|7||||||
 |portability|5|||||
 |Use of standard products|8|||||
