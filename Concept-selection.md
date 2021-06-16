@@ -9,13 +9,13 @@
 |Space consumed|6|
 |cost|5|
 
-## Pug chart
+## Pugh chart
 |Design objectives | weights | design 1 | design 2 | design 3 | design 4 | design 5 |
 |------------------|---------|----------|----------|----------|----------|----------|
 |(name of design holder) -->||Pavan|Anand|Harsha|Aizaz|Vaishnavi|
-|Safety|5||||||
-|Ease of use|7||||||
-|portability|5|||||
+|Safety|5|||datum|||
+|Ease of use|7|||datum|||
+|portability|5|||datum|||
 |Use of standard products|8|||||
 |space consumed|6|||||
 |cost|5|||||
